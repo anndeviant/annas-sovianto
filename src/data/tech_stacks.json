@@ -1,0 +1,194 @@
+[
+  {
+    "title": "Data/AI",
+    "stack": [
+      {
+        "name": "Python",
+        "icon": "/icons/tech/python.svg"
+      },
+      {
+        "name": "NumPy",
+        "icon": "/icons/tech/numpy.svg"
+      },
+      {
+        "name": "Pandas",
+        "icon": "/icons/tech/pandas.svg"
+      },
+      {
+        "name": "scikit-learn",
+        "icon": "/icons/tech/scikit-learn.svg"
+      },
+      {
+        "name": "PyTorch",
+        "icon": "/icons/tech/pytorch.svg"
+      },
+      {
+        "name": "TensorFlow",
+        "icon": "/icons/tech/tensorflow.svg"
+      },
+      {
+        "name": "FastAPI",
+        "icon": "/icons/tech/fastapi.svg"
+      },
+      {
+        "name": "PostgreSQL",
+        "icon": "/icons/tech/postgresql.svg"
+      },
+      {
+        "name": "Excel",
+        "icon": "/icons/tech/excel.svg"
+      },
+      {
+        "name": "Tableau",
+        "icon": "/icons/tech/tableau.svg"
+      },
+      {
+        "name": "R",
+        "icon": "/icons/tech/r.svg"
+      },
+      {
+        "name": "RStudio",
+        "icon": "/icons/tech/rstudio.svg"
+      }
+    ]
+  },
+  {
+    "title": "Fullstack",
+    "stack": [
+      {
+        "name": "TypeScript",
+        "icon": "/icons/tech/typescript.svg"
+      },
+      {
+        "name": "HTML",
+        "icon": "/icons/tech/html.svg"
+      },
+      {
+        "name": "CSS",
+        "icon": "/icons/tech/css.svg"
+      },
+      {
+        "name": "JavaScript",
+        "icon": "/icons/tech/javascript.svg"
+      },
+      {
+        "name": "React",
+        "icon": "/icons/tech/react.svg"
+      },
+      {
+        "name": "Angular",
+        "icon": "/icons/tech/angular.svg"
+      },
+      {
+        "name": "Next.js",
+        "icon": "/icons/tech/next-js.svg"
+      },
+      {
+        "name": "Node.js",
+        "icon": "/icons/tech/node-js.svg"
+      },
+      {
+        "name": "Spring Boot",
+        "icon": "/icons/tech/spring-boot.svg"
+      },
+      {
+        "name": ".NET",
+        "icon": "/icons/tech/dotnet.svg"
+      },
+      {
+        "name": "Tailwind CSS",
+        "icon": "/icons/tech/tailwind-css.svg"
+      },
+      {
+        "name": "MongoDB",
+        "icon": "/icons/tech/mongodb.svg"
+      }
+    ]
+  },
+  {
+    "title": "Tools",
+    "stack": [
+      {
+        "name": "VS Code",
+        "icon": "/icons/tech/vs-code.svg"
+      },
+      {
+        "name": "Jupyter",
+        "icon": "/icons/tech/jupyter.svg"
+      },
+      {
+        "name": "Git",
+        "icon": "/icons/tech/git.svg"
+      },
+      {
+        "name": "GitHub",
+        "icon": "/icons/tech/github.svg"
+      },
+      {
+        "name": "Docker",
+        "icon": "/icons/tech/docker.svg"
+      },
+      {
+        "name": "Postman",
+        "icon": "/icons/tech/postman.svg"
+      },
+      {
+        "name": "Vercel",
+        "icon": "/icons/tech/vercel.svg"
+      },
+      {
+        "name": "Notion",
+        "icon": "/icons/tech/notion.svg"
+      },
+      {
+        "name": "Excel",
+        "icon": "/icons/tech/excel.svg"
+      },
+      {
+        "name": "PowerPoint",
+        "icon": "/icons/tech/powerpoint.svg"
+      },
+      {
+        "name": "Google Workspace",
+        "icon": "/icons/tech/google-workspace.svg"
+      },
+      {
+        "name": "Microsoft Teams",
+        "icon": "/icons/tech/microsoft-teams.svg"
+      },
+      {
+        "name": "Canva",
+        "icon": "/icons/tech/canva.svg"
+      },
+      {
+        "name": "Figma",
+        "icon": "/icons/tech/figma.svg"
+      }
+    ]
+  },
+  {
+    "title": "GenAI",
+    "stack": [
+      {
+        "name": "Gemini",
+        "icon": "/icons/tech/gemini.svg"
+      },
+      {
+        "name": "Claude",
+        "icon": "/icons/tech/claude.svg"
+      },
+      {
+        "name": "NotebookLM",
+        "icon": "/icons/tech/notebooklm.svg"
+      },
+      {
+        "name": "Perplexity",
+        "icon": "/icons/tech/perplexity.svg"
+      },
+      {
+        "name": "Codex",
+        "icon": "/icons/tech/codex.svg"
+      }
+    ]
+  }
+]

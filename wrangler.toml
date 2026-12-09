@@ -1,0 +1,5 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "portfolio-anndeviant"
+# Static export from `npm run build` (next.config.ts: output "export").
+pages_build_output_dir = "out"
+compatibility_date = "2026-07-13"

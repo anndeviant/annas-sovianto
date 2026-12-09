@@ -1,0 +1,16 @@
+# Cloudflare Pages response headers (applies to the static export).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Hashed build output never changes under the same name.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Unhashed static assets: cache for a week.
+/bg/*
+  Cache-Control: public, max-age=604800
+/icons/*
+  Cache-Control: public, max-age=604800
+/assets/*
+  Cache-Control: public, max-age=604800
