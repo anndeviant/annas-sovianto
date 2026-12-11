@@ -17,6 +17,7 @@ import {
 } from "../lib/fallback-data";
 import { splitList } from "../lib/data-utils";
 import { getDisplayName } from "../lib/profile-contact";
+import { buildPortfolioJsonLd } from "../lib/site";
 import { getSupabaseClient } from "../lib/supabase";
 import type {
   EducationRow,
@@ -42,6 +43,10 @@ export default async function Home() {
 
   return (
     <main className="relative overflow-x-clip">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: buildPortfolioJsonLd(data.profile) }}
+      />
       <Navbar initials={data.profile.initials ?? "AS"} name={getDisplayName(data.profile)} />
       <Hero profile={data.profile} />
       <Stats stats={stats} />

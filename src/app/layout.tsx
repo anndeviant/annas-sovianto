@@ -4,6 +4,7 @@ import { Inter, Unbounded } from "next/font/google";
 import Background from "../components/ui/Background";
 import Cursor from "../components/ui/Cursor";
 import SmoothScroll from "../components/ui/SmoothScroll";
+import { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from "../lib/site";
 import "lenis/dist/lenis.css";
 import "./globals.css";
 
@@ -21,21 +22,38 @@ const unbounded = Unbounded({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://annas-sovianto.pages.dev"),
-  title: "Annas Sovianto",
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
   authors: [{ name: "Annas Sovianto" }],
   creator: "Annas Sovianto",
   publisher: "Annas Sovianto",
-  description:
-    "Annas Portfolio, focused on software engineering, data science, machine learning, and modern web experiences.",
+  description: SITE_DESCRIPTION,
+  keywords: [
+    "Annas Sovianto",
+    "Software Engineer",
+    "AI Builder",
+    "Data Science",
+    "Machine Learning",
+    "Full Stack Developer",
+    "Portfolio",
+  ],
   alternates: {
     canonical: "/",
   },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
-    title: "Annas Sovianto",
-    description:
-      "Annas Portfolio, focused on software engineering, data science, machine learning, and modern web experiences.",
-    url: "https://annas-sovianto.pages.dev/",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    url: `${SITE_URL}/`,
     type: "website",
     siteName: "Annas Portfolio",
     images: [
@@ -46,6 +64,12 @@ export const metadata: Metadata = {
         alt: "Annas Sovianto",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ["/assets/preview-img.png"],
   },
   icons: {
     icon: "/icon.svg",

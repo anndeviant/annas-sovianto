@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://annas-sovianto.pages.dev/sitemap.xml
