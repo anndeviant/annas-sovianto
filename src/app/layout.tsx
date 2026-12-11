@@ -21,8 +21,8 @@ const unbounded = Unbounded({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://portfolio-anndeviant.pages.dev"),
-  title: "Annas Sovianto | Software Engineer and AI Builder",
+  metadataBase: new URL("https://annas-sovianto.pages.dev"),
+  title: "Annas Sovianto",
   authors: [{ name: "Annas Sovianto" }],
   creator: "Annas Sovianto",
   publisher: "Annas Sovianto",
@@ -32,10 +32,10 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Annas Sovianto | Software Engineer and AI Builder",
+    title: "Annas Sovianto",
     description:
       "Annas Portfolio, focused on software engineering, data science, machine learning, and modern web experiences.",
-    url: "https://portfolio-anndeviant.pages.dev/",
+    url: "https://annas-sovianto.pages.dev/",
     type: "website",
     siteName: "Annas Portfolio",
     images: [
